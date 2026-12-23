@@ -1,5 +1,32 @@
-Implementation of Modified HTC Using VUMAT Subroutine
+Enhanced Local Damage Model with Bilinear Damage Evolution
 
-This repository contains an Abaqus VUMAT implementation of a modified Hsieh–Ting–Chen (HTC) equivalent strain formulation integrated within an enhanced local damage framework. The model is designed to simulate quasi-brittle fracture behavior under multiaxial loading conditions.
+An Abaqus/Explicit VUMAT subroutine for simulating quasi-brittle fracture under multiaxial loading. The model combines a modified Hsieh–Ting–Chen (HTC) equivalent strain with an enhanced local damage framework and a bilinear damage evolution law.
 
-The provided ZIP file is password-protected. The password can be obtained upon request by emailing rimen.jamatia@iitjammu.ac.in with your name, affiliation, and research topic.
+Repository contents
+File	Description
+Help_Guide_VUMAT_LocalModel_HTC_Bilinear	User guide for the subroutine
+FER_Bilinear.rar	VUMAT subroutine (password-protected)
+AnchorPull_Out.inp	Input file: anchor pull-out test
+Biaxial_RingTest_3D.inp	Input file: 3D biaxial ring test
+RcBeam_S0.rar	Input files: reinforced concrete beam, S0
+RcBeam_S6.rar	Input files: reinforced concrete beam, S6
+Requirements
+Abaqus/Explicit
+A Fortran compiler compatible with, and linked to, your Abaqus version
+Getting started
+Request the archive password (see below) and extract the subroutine.
+Read the help guide for the material parameters and model setup.
+Place the subroutine and an example input file in the same folder.
+Run the job from the Abaqus command line, for example:
+bash
+abaqus job=AnchorPull_Out user=<subroutine_file> interactive
+Requesting access
+
+To obtain the password, email rimen.jamatia@iitjammu.ac.in with your:
+
+Name
+Affiliation
+Research topic
+Contact
+
+For questions about the model or its implementation, write to the same address.
